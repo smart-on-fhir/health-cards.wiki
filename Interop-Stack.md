@@ -30,7 +30,7 @@ The end-to-end job of building a "Health Card" ecosystem requires several key co
 * DID methods for key discovery: `did:ion` method with long-form DIDs only. We require issuers to be identified by a long-form ION DID for discovery, but we do not require this DID to be anchored to a distributed ledger at this point (i.e., we use ION's long-form constructs only). This leaves open the possibility of allowing updates in the future, but keeps the resolution process static for now.
 * Binding Issuer DIDs to Domains:
   * `service` endpoints inside of long-form DID allowing DID -> domain discovery
-  * hosted `.well-known/did-configuration` allowing domain->DID discovery and confirmation
+  * hosted `.well-known/did-configuration.json` allowing domain->DID discovery and confirmation
 
   Note that many of the choice above follow from the use DID-SIOP: in DID-SIOP, the response is a Verifiable Presentation, encoded as an `id_token` JWS with compact serialization, optionally wrapped in a JWE when the verifier wants that. We use the same signature format for VCs inside the `id_token` as for the outer VP.
 
