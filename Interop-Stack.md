@@ -22,7 +22,7 @@ The end-to-end job of building a "Health Card" ecosystem requires several key co
   * For communicating between a holder app and a mobile website verifying party: DID-SIOP flow using a `openid://` link (though we should note that support for custom app schemes on iOS is limited; this is an issue for any attempt at a standardized redirection scheme, so we're exploring alternatives like file-download to trigger a better "app picker" UX)
   * For communicating between an wallet app and an on-device third-party verifier app, we expect that wallet apps may offer tailored mobile SDKs; the payloads are consistent with DID-SIOP requests and responses
 
-4. For claims within a VC, we us FHIR's standard JSON Bundle data structures as a general framework for conveying demographics and clinical results. We define detailed FHIR Profiles for specific domains (e.g., https://github.com/dvci/vaccine-credential-ig for Vaccination Credentials).
+4. For claims within a VC, we use FHIR's standard JSON Bundle data structures as a general framework for conveying demographic and clinical data. We define detailed FHIR Profiles for specific domains (e.g., https://github.com/dvci/vaccine-credential-ig for Vaccination Credentials).
 
 5. For signing, encrypting, and verifying statements, we wanted to pick algorithms and resolution protocols as specifically as feasible, for consistent implementations. We support:
 * Signatures: JWS compact serialization (`"alg": "ES256"`)
