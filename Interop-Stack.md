@@ -8,7 +8,7 @@ The end-to-end job of building a "Health Card" ecosystem requires several key co
 
 ---
 
-The Health Cards spec makes the following choices:
+### The Health Cards spec makes the following choices:
 
 1. Trust framework decisions are left out of band; initial deployments will include a registry of trusted issuers hosted by The Commons Project that will allow verifying parties to learn which issuers are participating (and to discover metadata about these issuers suitable for showing to end-users, such as organization names or logos). Anyone can host a similar registry, and it's up to verifiers to choose one or more registries, or create their own. The goal is to avoid placing limits on who can participate in the ecosystem, allowing different trust communities to evolve as needed.
 
