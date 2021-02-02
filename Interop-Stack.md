@@ -1,4 +1,4 @@
-The end-to-end job of building a "Health Card" ecosystem requires several key components. There are diverse standards for each, and for any given standard there a number of implementation decision to lock down if we expect to see interoperability. Here's a quick list:
+The end-to-end job of building a "Health Card" ecosystem requires several key components. There are diverse standards for each, and for any given standard there a number of implementation decisions to lock down if we expect to see interoperability. Here's a quick list:
 
 1. **Trust Framework** (e.g., how to tell who is/was a valid issuer)
 2. Protocols for **obtaining credentials** (e.g., how to retrieve and store a VC)
