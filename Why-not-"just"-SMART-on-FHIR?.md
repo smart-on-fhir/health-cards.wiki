@@ -1,5 +1,4 @@
-With SMART on FHIR as part of the required API surface area in certified EHRs, why is a (new) Health Cards project necessary?
-
+With SMART on FHIR as part of the required API surface area in certified EHRs, why is a (new) Health Cards project necessary? The SMART on FHIR OAuth model creates direct App::EHR connections, allowing trustworthy flow of data directly into an app. Why can't this be pressed into service for the Health Cards use case? TL;DR: SMART on FHIR helps, but it can't solve the whole problem.
 
 1. **Equitability**. A top-line goal is to ensure that Health Cards work for consumers with or without access to smartphone technology. The data in a Health Card must "work" (i.e., be interoperable, shareable, and tamper-proof) even in a workflow where the consumer holds records on paper.
 2. **Privacy**. The SMART on FHIR OAuth model creates direct App::EHR connections -- but for privacy reasons, we don't want Health Cards issuers to be aware of every verifier app or situation where Health Card data are used. This is a "tracking" issue.
