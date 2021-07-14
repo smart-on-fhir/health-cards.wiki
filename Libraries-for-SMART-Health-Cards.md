@@ -13,6 +13,10 @@ You'll need a library that supports generating multi-segment QRs, and allows con
 * **JS** https://github.com/soldair/node-qrcode
 * **Java, TypeScript/JavaScript, Python, C++, C, Rust** https://github.com/nayuki/QR-Code-generator
 
+## How can I debug QRs to check symbol size, error correction, etc?
+
+* http://qrlogo.kaarposoft.dk/qrdecode.html is very helpful browser-based tool (click "Produce debug output")
+
 ## What are good libraries for JWS?
 
 You'll need a library that supports binary payloads, and not just JSON payloads. Most JWS libraries handle this, but libraries limited to JWT do not.
