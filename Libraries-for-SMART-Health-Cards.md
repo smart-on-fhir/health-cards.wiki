@@ -4,6 +4,7 @@ For the most part, you can implement SMART Health Cards using a library for JWS 
 
 * **.NET** https://github.com/angusmillar/SmartHealthCard
 * **Ruby** https://github.com/dvci/health_cards/tree/main/
+* **Golang** https://github.com/amitkgupta/go-smarthealthcards
 
 ## What are good libraries for QR generation?
 
